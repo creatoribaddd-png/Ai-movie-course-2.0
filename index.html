@@ -1,5 +1,63 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Learn How to Make AI Movies | Course in Pakistan</title><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="s.css"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','917770161280169');fbq('track','PageView');</script></head><body class="home"><nav><b>AI Movie <span style="color:var(--lime)">Masterclass</span></b><a href="index.html" style="color:inherit">Home</a></nav>
-<header class="hero"><h1>Make your own<br><span class="hl">AI movies</span></h1>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Learn How to Make AI Movies | Course in Pakistan</title><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet"><style>:root{--bg:#060a08;--card:#0e1612;--ink:#f3f4ec;--mute:#b4b6ac;--lime:#39ff88;--volt:#d4ff3f;--aqua:#2ff3e0}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 'Outfit',sans-serif}
+h1,h2,h3,.price{font-family:'Unbounded',Impact,sans-serif;font-weight:900;line-height:1.02}
+h1{font-size:clamp(52px,10vw,120px);text-transform:uppercase}h2{font-size:clamp(38px,6vw,68px);text-transform:uppercase;margin-bottom:28px}h3{font-size:30px;margin-bottom:8px}
+p{color:var(--mute)}section,header,nav,footer{max-width:1100px;margin:auto;padding:56px 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding-block:18px}nav b{font-size:21px}
+.hero{text-align:center;padding-top:30px}.hero p{max-width:620px;margin:18px auto 26px}
+.hl{background:var(--lime);color:var(--bg);padding:0 .15em;border-radius:12px}
+.btn{display:inline-block;background:var(--lime);color:#111;font:700 17px 'Outfit',sans-serif;border:0;border-radius:40px;padding:14px 28px;text-decoration:none;cursor:pointer;text-align:center}
+.alt{background:none;color:var(--ink);border:1px solid #555}
+video{width:100%;display:block;border-radius:18px;background:#000}.hero video{margin-top:36px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid #2e312b;border-radius:22px;padding:28px}
+.wall{columns:3 260px;column-gap:14px}.wall video{margin-bottom:14px;break-inside:avoid}
+.card ul{list-style:none;margin:18px 0 24px}.card li::before{content:'✓ ';color:var(--lime);font-weight:700}
+.price{font-size:64px;margin-top:12px}.pro{background:var(--lime);color:#111}.pro p,.pro li::before{color:#111}.pro .btn{background:#111;color:#fff}
+.card .btn{width:100%}details{border-bottom:1px solid #333;padding:16px 0}summary{cursor:pointer;font-weight:700}
+.box{max-width:560px;margin:0 auto;padding:24px 20px 60px}.box .card{margin-bottom:16px}
+label{display:block;font-weight:700;margin:14px 0 6px}input[type=text],input[type=email],input[type=tel],input[type=file],select{width:100%;padding:13px;border-radius:12px;border:1px solid #444;background:#111;color:var(--ink);font:inherit}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.num{font:900 34px 'Unbounded',sans-serif;color:var(--lime)}
+#prev{max-height:240px;margin-top:12px;border-radius:12px;display:none;max-width:100%}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}footer{text-align:center;color:var(--mute)}
+.wide,.tall{display:grid;gap:14px;margin-top:14px}.wide{grid-template-columns:repeat(2,1fr)}.tall{grid-template-columns:repeat(4,1fr)}
+.wide video{aspect-ratio:16/9;object-fit:cover}.tall video{aspect-ratio:9/16;object-fit:cover}.tall video.fit{object-fit:contain}
+.home h2{text-align:center}#showcase>p{text-align:center}
+.hero video{border:2px solid var(--lime);box-shadow:0 0 60px #8ef46433;aspect-ratio:16/9;object-fit:cover}
+.strip{background:var(--lime);color:#111;text-align:center;padding:16px;font:900 24px 'Unbounded',sans-serif;text-transform:uppercase}
+.bar{display:none}
+@media(max-width:700px){section,header{padding-block:40px}.wide{grid-template-columns:1fr}.tall{grid-template-columns:repeat(2,1fr)}
+.bar{display:flex;position:fixed;bottom:0;left:0;right:0;justify-content:space-between;align-items:center;padding:10px 18px calc(10px + env(safe-area-inset-bottom));background:#1b1d1a;border-top:1px solid #333;z-index:5}.home{padding-bottom:76px}}
+.offer{max-width:460px;margin:28px auto 0;padding:18px;border:2px solid var(--lime);border-radius:20px;background:var(--card);text-align:center}
+.time{display:flex;justify-content:center;gap:10px;margin:12px 0}.time span{min-width:64px;font-size:13px;color:var(--mute)}.time i{display:block;font:900 38px 'Unbounded',sans-serif;color:var(--lime)}
+.meter{height:10px;background:#333;border-radius:9px;overflow:hidden;margin-bottom:8px}.meter div{height:100%;background:var(--lime)}
+.hero>.btn{margin:4px}
+/* neon theme */
+body{background:radial-gradient(900px 600px at 50% 0,#0f3d2455,transparent),radial-gradient(700px 700px at 100% 40%,#2ff3e014,transparent),radial-gradient(700px 700px at 0 75%,#39ff8816,transparent),var(--bg)}
+h1{font-size:clamp(34px,7.6vw,88px);line-height:1.15;letter-spacing:-.02em}h2{font-size:clamp(26px,4.2vw,46px);line-height:1.2}h3{font-size:21px;line-height:1.3}
+.hl{display:inline-block;background:linear-gradient(90deg,var(--volt),var(--lime),var(--aqua));box-shadow:0 0 50px #39ff8866;padding:0 .25em;border-radius:18px}
+h2::after{content:'';display:block;width:70px;height:5px;margin:14px auto 0;border-radius:9px;background:linear-gradient(90deg,var(--lime),var(--aqua));box-shadow:0 0 18px var(--lime)}
+nav b{font-family:'Unbounded',sans-serif;font-size:17px}.navbuy{padding:9px 18px;font-size:15px}
+.tag{display:inline-block;color:var(--lime);border:1px solid #39ff8855;border-radius:40px;padding:6px 16px;margin-bottom:22px;font-weight:600;font-size:14px}
+.btn{font-family:'Outfit',sans-serif;background:linear-gradient(90deg,var(--volt),var(--lime));box-shadow:0 0 24px #39ff8859;transition:transform .2s}.btn:hover{transform:translateY(-3px)}.alt{background:none;box-shadow:none;border-color:var(--aqua)}
+.card{background:linear-gradient(160deg,#13231b,var(--card));border-color:#39ff8833;transition:.25s}.card:hover{border-color:var(--lime);box-shadow:0 0 30px #39ff8826}.card h3{color:var(--lime)}
+.pro{background:linear-gradient(150deg,var(--volt),var(--lime) 55%,var(--aqua));box-shadow:0 0 55px #39ff8859}.pro h3{color:#06130b}.pro:hover{box-shadow:0 0 75px #39ff8880}.pro .btn{background:#06130b;color:var(--lime);box-shadow:none}
+.price{font-size:46px}.strip{background:linear-gradient(90deg,var(--volt),var(--lime),var(--aqua));font:700 17px 'Unbounded',sans-serif;max-width:none}
+video{border:1px solid #39ff8833}summary{color:var(--ink)}
+.offer{padding:0;border:0;background:none;max-width:480px}
+.clap{height:30px;border-radius:14px 14px 3px 3px;background:repeating-linear-gradient(115deg,var(--lime) 0 26px,#06130b 26px 52px);transform:rotate(-2.5deg);transform-origin:left bottom;box-shadow:0 0 25px #39ff8855}
+.slate{margin-top:5px;padding:18px;border:1px solid #39ff8877;border-radius:4px 4px 22px 22px;background:#0b1510;box-shadow:0 0 45px #39ff882e}
+.head{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--mute);font-size:14px}.head b{color:var(--ink);font-size:16px}.head b.left{color:var(--lime);font:700 17px 'Unbounded',sans-serif}
+.time{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}.time span{min-width:0;padding:12px 2px 8px;border:1px solid #39ff8844;border-radius:12px;background:linear-gradient(#10261a 50%,#0a1a12 50%);text-transform:uppercase;font-size:11px;letter-spacing:.1em}
+.time i{font:900 clamp(24px,6.5vw,34px) 'Unbounded',sans-serif;color:var(--lime);text-shadow:0 0 16px #39ff88aa;letter-spacing:0;font-variant-numeric:tabular-nums}
+.cells{display:flex;gap:4px;margin-bottom:12px}.cells em{flex:1;height:14px;border-radius:3px;background:#1d2b23}.cells em.on{background:var(--lime);box-shadow:0 0 8px #39ff8888}
+.bar{background:#0b1510ee;border-top-color:#39ff8855}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+@media(max-width:420px){nav b{font-size:13px}.navbuy{padding:8px 12px;font-size:13px}}
+.hero .offer{margin-top:52px}
+</style><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','917770161280169');fbq('track','PageView');</script></head><body class="home"><nav><b>AI Movie <span style="color:var(--lime)">Masterclass</span></b><a href="#pricing" class="btn navbuy">Get the course</a></nav>
+<header class="hero"><div class="tag">● AI filmmaking course in Pakistan</div><h1>Make your own<br><span class="hl">AI movies</span></h1>
 <p>Learn to turn a simple idea into a complete cinematic movie with Google Flow. No camera, no actors, no studio. Built for creators in Pakistan.</p>
 <a class="btn" href="#pricing">Join the course at <span class="p1">Rs 499</span></a> <a class="btn alt" href="#showcase">Watch AI videos</a>
 <div id="offer" class="offer"></div><video src="hero.mp4" poster="hero.jpg" preload="metadata" autoplay muted loop playsinline controls></video></header>
@@ -8,12 +66,41 @@
 <section><h2>From idea to movie</h2><div class="three"><div class="card"><h3>1. Write your story</h3><p>Turn a simple idea into a script and a shot list.</p></div><div class="card"><h3>2. Generate your scenes</h3><p>Create characters and shots with prompts in Google Flow.</p></div><div class="card"><h3>3. Edit and publish</h3><p>Add voice and music, then export for YouTube, Reels or TikTok.</p></div></div></section>
 <section><h2>Who this is for</h2><div class="three"><div class="card"><h3>Content creators</h3><p>Make story videos without a camera or crew.</p></div><div class="card"><h3>Freelancers</h3><p>Add AI video to the services you offer clients.</p></div><div class="card"><h3>Beginners and students</h3><p>Start from zero. No filmmaking experience needed.</p></div></div></section>
 <section id="pricing"><h2>Choose your package</h2><p style="text-align:center;margin-bottom:24px">100 launch seats across both packages, open until 5 January.</p><div class="three">
-<div class="card"><h3>Starter</h3><p>Course only</p><div class="price p1">Rs 499</div><p class="was">Launch price. Rs 999 after the offer.</p><ul><li>Google Flow training</li><li>Complete movie making</li><li>Long video creation</li></ul><a class="btn buy" href="https://www.webrodashboard.shop/store/pay.html?p=ai-movie-creation-2-0-499" id="buy1" data-v="499">Buy now</a></div>
-<div class="card pro"><h3>Pro (recommended)</h3><p>Course, prompts and support</p><div class="price">Rs 1,499</div><ul><li>Everything in Starter</li><li>UGC prompts bundle</li><li>Live support</li></ul><a class="btn buy" href="https://www.webrodashboard.shop/store/pay.html?p=aimoviecourse" data-v="1499">Buy now</a></div></div></section>
+<div class="card"><h3>Starter</h3><p>Course only</p><div class="price p1">Rs 499</div><p class="was">Launch price. Rs 999 after the offer.</p><ul><li>3 hours of video training</li><li>Step-by-step lessons from zero</li><li>Master prompts for movie scenes</li><li>Google Flow training</li><li>Script to final edit: complete movie</li><li>Long video creation</li><li>Keeping characters consistent</li></ul><a class="btn buy" href="https://www.webrodashboard.shop/store/pay.html?p=ai-movie-creation-2-0-499" id="buy1" data-v="499">Buy now</a></div>
+<div class="card pro"><h3>Pro (recommended)</h3><p>Course, prompts and support</p><div class="price">Rs 1,499</div><ul><li>Everything in Starter:</li><li>3 hours of step-by-step training</li><li>Master prompts for movie scenes</li><li><b>Plus: UGC prompts bundle</b></li><li><b>Plus: live support</b></li><li><b>Help with your prompts and Flow questions</b></li></ul><a class="btn buy" href="https://www.webrodashboard.shop/store/pay.html?p=aimoviecourse" data-v="1499">Buy now</a></div></div></section>
 <section><h2>Questions</h2><details><summary>Do I need any experience?</summary><p>No. The course starts with the basics.</p></details><details><summary>How do I pay?</summary><p>Send the amount by Easypaisa or JazzCash, then upload your payment screenshot on the checkout page.</p></details><details><summary>How do I get access?</summary><p>Send your details and screenshot on WhatsApp. We verify the payment and then share your course access.</p></details><details><summary>Are AI tool credits included?</summary><p>Google Flow has its own plans and credits. They are not included in the course price.</p></details></section>
 <section class="hero"><h2>Your first scene starts with one prompt</h2><a class="btn" href="#pricing">Buy the course</a></section>
 <footer>© 2026 AI Movie Masterclass</footer>
-<div class="bar"><span><b>From <span class="p1">Rs 499</span></b></span><a class="btn" href="#pricing">Buy now</a></div><script>document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>{if(v!==e.target&&!v.muted)v.pause()}),true)</script><script src="offer.js"></script><script>
+<div class="bar"><span><b>From <span class="p1">Rs 499</span></b></span><a class="btn" href="#pricing">Buy now</a></div><script>document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>{if(v!==e.target&&!v.muted)v.pause()}),true)</script><script>
+// Jab bhi payment account mein confirm ho, "sold" ko 1 barha dein aur yeh file dobara upload karein.
+const OFFER = { total: 100, sold: 0, ends: '2027-01-05T23:59:59+05:00' };
+
+(function () {
+  const left = Math.max(0, OFFER.total - OFFER.sold);
+  const box = document.getElementById('offer');
+  function tick() {
+    const ms = new Date(OFFER.ends) - Date.now();
+    const on = ms > 0 && left > 0;
+    const price = on ? '499' : '999';
+    document.querySelectorAll('.p1').forEach(e => e.textContent = 'Rs ' + price);
+    document.querySelectorAll('.was').forEach(e => e.hidden = !on);
+    const b = document.getElementById('buy1');
+    if (b) { b.href = on ? 'https://www.webrodashboard.shop/store/pay.html?p=ai-movie-creation-2-0-499' : 'checkout.html?plan=999'; b.dataset.v = price; }
+    const opt = document.querySelector('#plan option');
+    if (opt) { opt.value = price; opt.textContent = 'Starter, Rs ' + price; }
+    if (!box) return;
+    if (!on) { box.innerHTML = '<b>The launch offer has ended.</b>'; return; }
+    const s = Math.floor(ms / 1000);
+    const t = [[Math.floor(s / 86400), 'Days'], [Math.floor(s / 3600) % 24, 'Hours'], [Math.floor(s / 60) % 60, 'Mins'], [s % 60, 'Secs']];
+    const cells = Array.from({ length: 20 }, (_, i) => '<em' + (i < Math.ceil(left / OFFER.total * 20) ? ' class="on"' : '') + '></em>').join('');
+    box.innerHTML = '<div class="clap"></div><div class="slate"><div class="head"><b>🎬 Launch offer</b><span>Ends 5 January</span></div><div class="time">' +
+      t.map(x => '<span><i>' + String(x[0]).padStart(2, '0') + '</i>' + x[1] + '</span>').join('') +
+      '</div><div class="cells">' + cells + '</div><div class="head"><span>Offer seats left</span><b class="left">' + left + ' / ' + OFFER.total + '</b></div></div>';
+    setTimeout(tick, 1000);
+  }
+  tick();
+})();
+</script><script>
 fbq('track','ViewContent',{content_name:'AI Movie Masterclass',content_category:'Course'});
 const io=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){x.target.poster=x.target.dataset.poster;io.unobserve(x.target)}}),{rootMargin:'300px'});
 document.querySelectorAll('video[data-poster]').forEach(v=>io.observe(v));
